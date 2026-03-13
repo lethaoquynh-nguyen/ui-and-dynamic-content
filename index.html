@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Tech List</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+    <div class="page-wrap">
+        <section class="widget">
+            <header class="masthead">
+                <img src="./img/masthead.jpg" alt="Black and white tech setup" class="masthead__image" />
+                <div class="masthead__overlay"></div>
+
+                <div class="masthead__content">
+                    <p class="label">SHOPPING WIDGET</p>
+                    <p class="tagline">Build your next tech pickup. One item at a time.</p>
+                </div>
+            </header>
+
+            <main class="content">
+                <div class="hero-grid">
+                    <div class="title-block">
+                        <p class="tiny-line">TECH GEAR / CURATED LIST</p>
+                        <h1>NEON TECH LIST</h1>
+                    </div>
+
+                    <div class="intro-copy">
+                        <p>
+                            Whether you're a casual user or a tech enthusiast, our Neon Tech List is the perfect place to organize your must-have items. Start creating your ultimate shopping list now!
+                        </p>
+                    </div>
+
+                    <div class="thumb-card">
+                        <div class="thumb-card__accent"></div>
+                        <img src="./img/intro-img.jpg" alt="Headphones and earpods in neon lights" />
+                    </div>
+                </div>
+
+                <div class="controls-panel">
+                    <label for="item-input" class="sr-only">Enter a tech item</label>
+                    <input type="text" id="item-input" placeholder="Enter a tech item..." autocomplete="off" />
+                    <button id="add-button" type="button">ADD ITEM</button>
+                </div>
+
+                <div class="actions-row">
+                    <p class="list-hint">Tech items in your list:</p>
+
+                    <button id="clear-button" class="secondary-button" type="button">
+                        CLEAR LIST
+                    </button>
+                </div>
+
+                <p class="feedback" id="feedback"></p>
+
+                <ul id="item-list" class="item-list"></ul>
+
+                <p id="empty-state" class="empty-state">
+                    Your current tech list is empty. Add something above.
+                </p>
+            </main>
+
+            <footer class="footer">
+                <p class="footer__title">CONNECT WITH US</p>
+                <div class="socials">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                </div>
+            </footer>
+        </section>
+    </div>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
